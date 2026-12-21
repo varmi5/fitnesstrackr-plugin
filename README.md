@@ -63,3 +63,7 @@ Optional scope (requested only when explicitly enabled/approved):
 - Support: https://fitnesstrackr.co.uk/support
 - Privacy policy: https://fitnesstrackr.co.uk/privacy
 - Terms of service: https://fitnesstrackr.co.uk/terms
+
+## License
+
+Released under the **GNU Affero General Public License v3.0 (AGPL-3.0)** — see [LICENSE](./LICENSE).

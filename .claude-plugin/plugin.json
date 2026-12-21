@@ -1,0 +1,11 @@
+{
+  "name": "mcp-logger",
+  "version": "1.4.0",
+  "description": "Log meals and review nutrition, energy, body measurements, sleep sessions and synced workouts in your private FitnessTrackr account.",
+  "author": {
+    "name": "FitnessTrackr",
+    "email": "support@fitnesstrackr.co.uk"
+  },
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

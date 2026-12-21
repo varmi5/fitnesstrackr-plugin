@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "mcp-logger": {
+    "fitnesstrackr": {
       "type": "streamable-http",
       "url": "https://fitnesstrackr.co.uk/mcp",
       "extensions": {

@@ -15,8 +15,13 @@ Log meals and drinks from chat or meal photos, search UK reference and branded f
    ```
    https://github.com/varmi5/fitnesstrackr-plugin
    ```
-3. Confirm the `mcp-logger` connector and `fitness-nutrition-mcp` skill appear, then select **Import**.
-4. Open the installed plugin, select **Connect** on FitnessTrackr, sign in to your FitnessTrackr account, and approve permissions.
+3. Confirm the `fitnesstrackr` connector and `fitness-nutrition-mcp` skill appear, then select **Import**.
+4. Open the installed plugin, select **Connect** on `fitnesstrackr`, sign in to your FitnessTrackr account, and approve permissions.
+
+> **Note on icons in Perplexity:** Perplexity's GitHub plugin importer currently reads only `name` and `description` from `plugin.json` and does not expose a custom icon field or edit button on GitHub-imported plugins. If you want the FitnessTrackr logo on the card in Perplexity, add it via **Add custom → Add MCP connector → Remote → Change icon** (uploading [`assets/icon.png`](./assets/icon.png), 16 KB) or update the icon using the Perplexity CLI:
+> ```bash
+> perplexity computer connectors edit "fitnesstrackr" --icon ./assets/icon.png
+> ```
 
 ## ChatGPT
 
@@ -46,11 +51,11 @@ Optional scope (requested only when explicitly enabled/approved):
 
 ## Package Contents
 
-- `plugin.json` — Agent Plugins 1.0.0 manifest
+- `plugin.json` — Agent Plugins 1.0.0 manifest (`name: "fitnesstrackr"`)
 - `mcp.json` / `.mcp.json` — remote Streamable HTTP MCP declaration (`https://fitnesstrackr.co.uk/mcp`)
 - `.codex-plugin/plugin.json` & `.claude-plugin/plugin.json` — host compatibility manifests
 - `skills/fitness-nutrition-mcp/SKILL.md` — meal-logging and health-review guidance
-- `assets/icon.png` & `assets/icon.svg` — FitnessTrackr brand icons
+- `assets/icon.png`, `assets/logo.png` & `assets/icon.svg` — FitnessTrackr brand icons
 
 ## Links
 

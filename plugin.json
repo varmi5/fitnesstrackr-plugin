@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "mcp-logger",
+  "name": "fitnesstrackr",
   "version": "1.4.0",
   "description": "Log meals and review nutrition, energy, body measurements, sleep sessions and synced workouts in your private FitnessTrackr account.",
   "author": {
@@ -30,5 +30,7 @@
         "termsOfServiceURL": "https://fitnesstrackr.co.uk/terms"
       }
     }
-  }
+  },
+  "homepage": "https://fitnesstrackr.co.uk/connect",
+  "repository": "https://github.com/varmi5/fitnesstrackr-plugin"
 }
